@@ -1,27 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap");
+
+:root {
+  --color-texto: #591985;
+  --color-grupo: #8ecafa;
+  --color-terciario: #698733;
+  --color-fondo: #496780;
+  --color-borde: #314657;
+
+  --fuente-principal: "Arial", sans-serif;
+  --codigo-fuente: "Courier New", monospace;
+
+  --espaciado-pequeno: 8px;
+  --espaciado-medio: 16px;
+  --espaciado-grande: 24px;
+  --espaciado-extra-grande: 34px;
+  --margen-tarjeta: 3%;
+  --padding-haeder: 60px;
+}
+
 body {
-  font-family: sans-serif;
-  color: #080909;
+  font-family: "Redaction 50", var(--fuente-principal);
+  color: var(--color-texto);
+  font-size: var(--espaciado-medio);
 }
 
 header nav ul li a {
-  color: #080909;
+  color: var(--color-texto);
   text-decoration: none;
 }
-header{
-  background-image: url("https://i.pinimg.com/736x/97/08/fe/9708fe27c3df978b9692239a321b87d7.jpg");
+
+header {
+  background-image: url("https://i.pinimg.com/736x/25/b6/5c/25b65c75d1ad67d564b2978dc3dbcca1.jpg");
+  
+  background-size: 100% auto; 
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 200px;
+  padding: var(--padding-haeder);
+  border-radius: 15px;
 }
+
 li {
-    display: inline-block;
-    margin: 0 15px;
+  display: inline-block;
+  margin: 0 15px;
 }
 header {
-  background-color: #5a8b9e;
-  padding: 20px;
+  background-color: var(--color-grupo);
   text-align: left;
   border-radius: 15px;
 }
 aside ul li a {
-  color: #080909;
+  color: var(--color-texto);
 }
 aside {
   padding: 20px;
@@ -29,7 +58,7 @@ aside {
   text-align: left;
 }
 article {
-  background-color: #4dadf7;
+  background-color: var(--color-fondo);
   padding: 12px 24px;
 }
 article {
@@ -37,7 +66,7 @@ article {
 }
 
 footer ul li a {
-  color: #080909;
+  color: var(--color-texto);
 }
 footer {
   text-align: left;
@@ -46,23 +75,23 @@ footer {
 }
 
 #btn-destacado {
-  color: #080909;
-  background-color: #87ceeb;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
 }
 
 .btn-comprar {
-  color: #080805;
-  background-color: #87ceeb;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
   padding: 10px 15px;
   text-decoration: none;
   display: inline-block;
 }
 main {
-  background-color: #4dadf7;
+  background-color: var(--color-borde);
   padding: 20px;
   min-height: 200px;
   border-radius: 20px;
 }
 .btn-comprar.btn-destacado {
-  background-color: #00a6ff;
+  background-color: var(--color-terciario);
 }

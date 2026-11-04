@@ -1,1 +1,1 @@
-# CSS
+Durante la revisión de la hoja de estilos se identificó la importancia de centralizar los valores de diseño mediante variables CSS declaradas en el selector :root. Esta práctica permite mantener una identidad visual coherente y facilita el mantenimiento del código.
