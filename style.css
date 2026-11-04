@@ -4,30 +4,65 @@ body {
 }
 
 header nav ul li a {
-  color: #00a6ff;
+  color: #080909;
+  text-decoration: none;
 }
-
+header{
+  background-image: url("https://i.pinimg.com/736x/97/08/fe/9708fe27c3df978b9692239a321b87d7.jpg");
+}
+li {
+    display: inline-block;
+    margin: 0 15px;
+}
+header {
+  background-color: #5a8b9e;
+  padding: 20px;
+  text-align: left;
+  border-radius: 15px;
+}
 aside ul li a {
-  color: #00a6ff;
+  color: #080909;
+}
+aside {
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+}
+article {
+  background-color: #4dadf7;
+  padding: 12px 24px;
+}
+article {
+  margin: 3%;
 }
 
 footer ul li a {
   color: #080909;
 }
+footer {
+  text-align: left;
+  border-radius: 15px;
+  padding: 20px;
+}
 
 #btn-destacado {
   color: #080909;
-  background-color: #00a6ff;
+  background-color: #87ceeb;
 }
 
 .btn-comprar {
   color: #080805;
-  background-color: #00a6ff;
+  background-color: #87ceeb;
   padding: 10px 15px;
   text-decoration: none;
   display: inline-block;
 }
-
+main {
+  background-color: #4dadf7;
+  padding: 20px;
+  min-height: 200px;
+  border-radius: 20px;
+}
 .btn-comprar.btn-destacado {
   background-color: #00a6ff;
 }
