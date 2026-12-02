@@ -93,3 +93,56 @@ body {
 .pie__enlace {
   color: var(--color-texto);
 }
+
+.menu-lateral {
+  flex: 0 0 220px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+  background: var(--color-grupo);
+}
+
+.menu-lateral__titulo {
+  margin-top: 0;
+}
+
+.menu-lateral__lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-medio);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-lateral__item {
+  margin: 0;
+}
+
+.menu-lateral__enlace {
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.catalogo {
+  flex: 1;
+  min-width: 0;
+  padding: 20px;
+  min-height: 200px;
+  border-radius: 20px;
+  background-color: var(--color-borde);
+}
+
+.catalogo__productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  align-items: stretch;
+  gap: var(--espaciado-grande);
+  height: 100%;
+}
+
+@media (max-width: 760px) {
+  .menu-lateral {
+    flex-basis: auto;
+  }
+}

@@ -1,103 +1,51 @@
-@import url("https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap");
-@import url("componentes/button.css");
-@import url("componentes/general.css");
-@import url("componentes/tarjeta.css");
-
 :root {
   --color-texto: #591985;
   --color-grupo: #8ecafa;
   --color-terciario: #698733;
   --color-fondo: #496780;
   --color-borde: #314657;
-
-  --color-secundario: #8ecafa;
-
-  --fuente-principal: "Arial", sans-serif;
-  --codigo-fuente: "Courier New", monospace;
-
+  --fuente-principal: Arial, sans-serif;
   --espaciado-pequeno: 8px;
   --espaciado-medio: 16px;
   --espaciado-grande: 24px;
   --espaciado-extra-grande: 34px;
   --margen-tarjeta: 3%;
-  --padding-haeder: 60px;
+  --padding-header: 32px 60px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
 }
 
 body {
+  margin: 0;
   font-family: "Redaction 50", var(--fuente-principal);
   color: var(--color-texto);
   font-size: var(--espaciado-medio);
 }
 
-header nav ul li a {
-  color: var(--color-texto);
-  text-decoration: none;
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
 }
 
-header {
-  background-image: url("https://i.pinimg.com/736x/25/b6/5c/25b65c75d1ad67d564b2978dc3dbcca1.jpg");
-
-  background-size: 100% auto;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 200px;
-  padding: var(--padding-haeder);
-  border-radius: 15px;
+.main-wrapper {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  gap: var(--espaciado-grande);
+  padding: var(--espaciado-grande);
 }
 
-li {
-  display: inline-block;
-  margin: 0 15px;
-}
-header {
-  background-color: var(--color-grupo);
-  text-align: left;
-  border-radius: 15px;
-}
-aside ul li a {
-  color: var(--color-texto);
-}
-aside {
-  padding: 20px;
-  border-radius: 15px;
-  text-align: left;
-}
-article {
-  background-color: var(--color-fondo);
-  padding: 12px 24px;
-}
-
-article {
-  margin: 3%;
-}
-
-footer ul li a {
-  color: var(--color-texto);
-}
-footer {
-  text-align: left;
-  border-radius: 15px;
-  padding: 20px;
-}
-
-#btn-destacado {
-  color: var(--color-texto);
-  background-color: var(--color-fondo);
-}
-
-.btn-comprar {
-  color: var(--color-texto);
-  background-color: var(--color-fondo);
-  padding: 10px 15px;
-  text-decoration: none;
-  display: inline-block;
-}
-main {
-  background-color: var(--color-borde);
-  padding: 20px;
-  min-height: 200px;
-  border-radius: 20px;
-}
-.btn-comprar.btn-destacado {
-  background-color: var(--color-terciario);
+@media (max-width: 760px) {
+  .main-wrapper {
+    flex-direction: column;
+  }
 }

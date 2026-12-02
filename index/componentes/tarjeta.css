@@ -10,9 +10,31 @@
     box-shadow 0.3s ease;
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+.card__title {
+  color: var(--color-texto);
+}
+
+.card__description {
+  color: var(--color-texto);
+  flex-grow: 1;
+}
+
+.card__price-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--espaciado-medio);
+  margin-top: auto;
+}
+
+.card__price {
+  color: var(--color-texto);
+  font-weight: bold;
+  margin: var(--espaciado-medio) 0;
+}
+
+.card .btn {
+  align-self: flex-start;
 }
 
 .card__title {

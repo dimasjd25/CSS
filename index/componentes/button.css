@@ -1,17 +1,14 @@
 .btn {
-  color: var(--color-texto);
-  background-color: var(--color-fondo);
-  padding: 10px 15px;
-  text-decoration: none;
   display: inline-block;
-  border-radius: 8px;
-  transition:
-    background-color 0.3s,
-    transform 0.2s;
+  padding: 10px 15px;
+  color: var(--color-texto);
+  background-color: var(--color-grupo);
+  border-radius: 6px;
+  text-decoration: none;
 }
 
 .btn--destacado {
-  background-color: var(--color-fondo);
+  background-color: var(--color-terciario);
 }
 
 .btn:hover {
