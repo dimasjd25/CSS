@@ -1,4 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap");
+@import url("componentes/button.css");
+@import url("componentes/general.css");
+@import url("componentes/tarjeta.css");
 
 :root {
   --color-texto: #591985;
@@ -6,6 +9,8 @@
   --color-terciario: #698733;
   --color-fondo: #496780;
   --color-borde: #314657;
+
+  --color-secundario: #8ecafa;
 
   --fuente-principal: "Arial", sans-serif;
   --codigo-fuente: "Courier New", monospace;
@@ -31,8 +36,8 @@ header nav ul li a {
 
 header {
   background-image: url("https://i.pinimg.com/736x/25/b6/5c/25b65c75d1ad67d564b2978dc3dbcca1.jpg");
-  
-  background-size: 100% auto; 
+
+  background-size: 100% auto;
   background-position: center;
   background-repeat: no-repeat;
   min-height: 200px;
@@ -61,6 +66,7 @@ article {
   background-color: var(--color-fondo);
   padding: 12px 24px;
 }
+
 article {
   margin: 3%;
 }

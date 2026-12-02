@@ -1,0 +1,31 @@
+.card {
+  position: relative;
+  background-color: var(--color-fondo);
+  padding: 12px 24px;
+  margin: var(--margen-tarjeta);
+}
+
+.card__title {
+  color: var(--color-texto);
+}
+
+.card__description {
+  color: var(--color-texto);
+}
+
+.card__price {
+  color: var(--color-texto);
+  font-weight: bold;
+}
+
+.card--destacada::after {
+  content: "¡Oferta!";
+  display: inline-block;
+  background-color: var(--color-terciario);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 8px;
+}
