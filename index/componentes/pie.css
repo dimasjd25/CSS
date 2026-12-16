@@ -1,0 +1,30 @@
+.footer {
+    grid-area: footer;
+
+    background-color: var(--color-principal);
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}

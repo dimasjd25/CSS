@@ -1,0 +1,30 @@
+.sidebar {
+    grid-area: sidebar;
+
+    background-color: var(--color-blanco);
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 14px 0;
+}
+
+.sidebar a {
+    color: var(--color-secundario);
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}

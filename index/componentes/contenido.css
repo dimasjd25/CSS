@@ -1,0 +1,15 @@
+.main-content {
+    grid-area: contenido;
+    min-width: 0;
+}
+
+/* GRID RESPONSIVE */
+
+.catalog {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: var(--espaciado-grande);
+}
